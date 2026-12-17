@@ -1,0 +1,4 @@
+firmware/anc/config.h
+__pycache__/
+*.csv
+.vscode/
